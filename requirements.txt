@@ -1,0 +1,5 @@
+psutil
+pyqtgraph
+pywifi
+speedtest-cli
+PyQt6 ; or PyQt5
