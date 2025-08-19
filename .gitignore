@@ -10,8 +10,6 @@ env/
 
 # PyInstaller build
 build/
-dist/
-*.spec
 
 # OS files
 .DS_Store
@@ -27,5 +25,4 @@ Thumbs.db
 *.sublime-project
 *.sublime-workspace
 
-# Executables
-*.exe
+
